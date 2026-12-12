@@ -1,0 +1,2 @@
+pm_api_token_id     = "terraform@pve!provider-token"
+pm_api_token_secret = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
